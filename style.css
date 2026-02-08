@@ -1,0 +1,92 @@
+/* PAGE 2 BODY */
+body {
+    font-family: 'Pacifico', cursive;
+    background-color: #ffb4ea;
+    text-align: center;
+    margin: 0;
+    padding-top: 0px;
+
+    background-image: url("bg 2.png");
+    background-size: cover;          /* NO zooming */
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+}
+
+/* Hover effect */
+button:hover {
+    background-color: #cb0188;
+    transform: scale(1.1);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+/* Small letter — bottom corner */
+.letter-small {
+    width: 120px;
+    position: fixed;
+    bottom: 40px;
+    left: 40px;     /* LEFT side */
+    right: auto;    /* cancel right */
+    cursor: pointer;
+    z-index: 2;
+}
+/* Big pop-up letter */
+.letter-big {
+    width: 350px;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: none;
+    z-index: 10;
+    cursor: pointer;
+}
+/* Invisible clickable area on top of the envelope */
+.envelope-click {
+    position: fixed;
+    bottom: 50px;      /* adjust to match envelope in background */
+    left: 40px;        /* adjust to match envelope in background */
+    width: 400px;      /* width of the envelope */
+    height: 400px;     /* height of the envelope */
+    cursor: pointer;
+    z-index: 10;
+    /* invisible */
+    background-color: rgba(0,0,0,0);  
+}
+
+/* Big popup image */
+.letter-big {
+    width: 600px;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: none;
+    z-index: 20;
+    cursor: pointer;
+}
+/* Invisible clickable area centered */
+.envelope-click {
+    position: fixed;          /* relative to viewport */
+    top: 50%;                 /* center vertically */
+    left: 50%;                /* center horizontally */
+    width: 120px;             /* adjust to envelope size */
+    height: 120px;            /* adjust to envelope size */
+    transform: translate(-50%, -50%); /* truly center the div */
+    cursor: pointer;
+    z-index: 10;
+    background-color: rgba(0,0,0,0);  /* completely invisible */
+}
+
+/* Big popup image */
+.letter-big {
+    width: 900px;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: none;     /* hidden at first */
+    z-index: 20;
+    cursor: pointer;
+}
+

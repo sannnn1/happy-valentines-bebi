@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Next Page</title>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            background-image: url("openme. png.png");
+  background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+        }
+    </style>
+</head>
+
+    <script>
+        function goHome() {
+            window.location.href = "index.html"; // click anywhere goes back
+        }
+    </script>
+</body>
+<!-- Big popup image (hidden initially) -->
+<img src="letter. png.png" id="letterBig" class="letter-big" onclick="closeLetter()">
+
+<!-- Invisible clickable area over the envelope -->
+<div class="envelope-click" onclick="openLetter()"></div>
+
+</html>
+<script>
+function openLetter() {
+    document.getElementById("letterBig").style.display = "block";
+}
+
+function closeLetter() {
+    document.getElementById("letterBig").style.display = "none";
+}
+</script>
+
